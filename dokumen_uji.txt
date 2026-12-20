@@ -1,2 +1,0 @@
-Ini adalah dokumen pengujian tanda tangan digital menggunakan ML-DSA-65.
-Nama: Resyad Agung Wicaksonos
